@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://y674l7kl8tes"]
+
+[ext_resource type="Texture2D" uid="uid://0tb74todah5e" path="res://Assets/tiny_factory_assets2D/MainCharacter/tile_0120.png" id="1_xhfnw"]
+
+[node name="Node2D" type="Node2D" unique_id=105496588]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1248302006]
+
+[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=1479275065]
+texture = ExtResource("1_xhfnw")

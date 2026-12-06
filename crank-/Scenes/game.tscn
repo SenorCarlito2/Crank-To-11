@@ -267,11 +267,8 @@ sources/2 = SubResource("TileSetAtlasSource_e2o6t")
 
 [node name="Game" type="Node2D" unique_id=1823145873]
 
-[node name="TileMap" type="TileMap" parent="." unique_id=649444326]
-tile_set = SubResource("TileSet_riqys")
-format = 2
+[node name="TileMap" type="Node" parent="." unique_id=677431234]
 
-[node name="TileMap" type="TileMap" parent="TileMap" unique_id=1774866099]
+[node name="Layer0" type="TileMapLayer" parent="TileMap" unique_id=1918471747]
+use_parent_material = true
 tile_set = SubResource("TileSet_riqys")
-format = 2
-layer_0/tile_data = PackedInt32Array(-1048578, 65538, 268435458, -1048579, 131074, 268435458, -1048580, 196610, 268435458, -1048581, 65538, 268435458, -1048582, 131074, 268435458, -1048583, 196610, 268435458, -1048584, 65538, 268435458, -1048585, 131074, 268435458, -1048586, 196610, 268435458, -1048587, 65538, 268435458, -1048588, 131074, 268435458, -1048589, 196610, 268435458)
