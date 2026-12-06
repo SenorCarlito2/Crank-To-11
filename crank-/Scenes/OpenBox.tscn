@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://cro1xk0yfkouv"]
+
+[ext_resource type="Texture2D" uid="uid://b1xu266k65lg4" path="res://Assets/tiny_factory_assets2D/Tiles/tile_0109.png" id="1_rbmm4"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_bhunq"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_sn0t7"]
+size = Vector2(16, 14)
+
+[node name="OpenBox" type="Node2D" unique_id=1241235664]
+visibility_layer = 512
+z_index = 10
+
+[node name="RigidBody2D" type="RigidBody2D" parent="." unique_id=1423307785]
+disable_mode = 2
+physics_material_override = SubResource("PhysicsMaterial_bhunq")
+gravity_scale = 0.0
+
+[node name="Sprite2D" type="Sprite2D" parent="RigidBody2D" unique_id=542042789]
+texture = ExtResource("1_rbmm4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D" unique_id=1245436386]
+position = Vector2(0, 1)
+shape = SubResource("RectangleShape2D_sn0t7")

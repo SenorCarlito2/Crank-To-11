@@ -2,13 +2,13 @@
 
 [ext_resource type="Texture2D" uid="uid://c77tlkocwy21b" path="res://Assets/tiny_factory_assets2D/Tilemap/tilemap.png" id="1_qxrlw"]
 [ext_resource type="PackedScene" uid="uid://y674l7kl8tes" path="res://Scenes/Player.tscn" id="2_wrm1d"]
+[ext_resource type="PackedScene" uid="uid://cro1xk0yfkouv" path="res://Scenes/OpenBox.tscn" id="3_wrm1d"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_wrm1d"]
 texture = ExtResource("1_qxrlw")
 separation = Vector2i(1, 1)
 0:0/0 = 0
 1:0/0 = 0
-2:0/0 = 0
 3:0/0 = 0
 4:0/0 = 0
 5:0/0 = 0
@@ -103,7 +103,6 @@ separation = Vector2i(1, 1)
 10:7/0 = 0
 11:7/0 = 0
 0:8/0 = 0
-1:8/0 = 0
 2:8/0 = 0
 3:8/0 = 0
 4:8/0 = 0
@@ -138,6 +137,8 @@ separation = Vector2i(1, 1)
 9:10/0 = 0
 10:10/0 = 0
 11:10/0 = 0
+2:0/0 = 0
+1:8/0 = 0
 
 [sub_resource type="TileSet" id="TileSet_sn0t7"]
 sources/0 = SubResource("TileSetAtlasSource_wrm1d")
@@ -158,3 +159,6 @@ position = Vector2(0, -8)
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=1370658016]
 zoom = Vector2(5, 5)
 position_smoothing_speed = 10.0
+
+[node name="OpenBox" parent="." unique_id=1241235664 instance=ExtResource("3_wrm1d")]
+position = Vector2(42, 1)
