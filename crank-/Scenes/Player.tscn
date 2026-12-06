@@ -43,13 +43,14 @@ animations = [{
 radius = 6.0
 
 [node name="Player" type="CharacterBody2D" unique_id=1576915707]
+z_index = 1
 script = ExtResource("1_gntrk")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1364574639]
 sprite_frames = SubResource("SpriteFrames_bhunq")
 animation = &"Idle"
 autoplay = "Idle"
-frame_progress = 0.99407804
+frame_progress = 0.47471452
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=579869748]
 position = Vector2(0, 6)
