@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://by6mhvtpia63s"]
+
+[ext_resource type="Texture2D" uid="uid://dhrlwpvm8rcce" path="res://Assets/tiny_factory_assets2D/Tiles/tile_0090.png" id="1_1cmwl"]
+
+[node name="Button" type="Node2D" unique_id=1360806286]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1620687833]
+texture = ExtResource("1_1cmwl")

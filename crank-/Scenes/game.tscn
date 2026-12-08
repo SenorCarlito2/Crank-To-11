@@ -161,4 +161,4 @@ zoom = Vector2(5, 5)
 position_smoothing_speed = 10.0
 
 [node name="OpenBox" parent="." unique_id=1241235664 instance=ExtResource("3_wrm1d")]
-position = Vector2(42, 1)
+position = Vector2(96, 1)
